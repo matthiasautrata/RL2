@@ -37,6 +37,11 @@ and ODRL import. Mechanized proofs of termination, determinism, and selected sem
 would be useful, but RL2 does not prescribe an implementation language, intermediate
 representation, or proof assistant.
 
+`odrl-2-2-evaluation-engine-architecture.md` is the current consolidated design for such an
+evaluator: architecture, representation layers, duty-state derivation, engine alternatives, and
+roadmap. `themis-2.md` is the preceding design baseline; the successor records which conclusions it
+preserves and which it explicitly supersedes.
+
 ## Additional profiles
 
 Potential profiles include privacy and data protection, licensing, employment, organizational
