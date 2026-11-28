@@ -5,6 +5,8 @@ the language, pure evaluation semantics, ODRL migration contract, and conformanc
 designed for reliable machine generation while remaining readable as RDF. The current proposal
 version is 0.7.
 
+**Shared ways of working:** `~/src/notes/ways-of-working/ways-of-working.md` (the notes vault) states the conventions common to all projects. This file instantiates them; a rule here that contradicts one there is raised with the owner, not silently kept.
+
 ## Working principles
 
 - Prefer a smaller orthogonal language to speculative completeness.
